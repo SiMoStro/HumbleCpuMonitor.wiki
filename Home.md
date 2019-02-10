@@ -1,6 +1,8 @@
 # Humble CPU Monitor
 This is Humble CPU Monitor: its only ability is to check the total CPU usage through the Windows Performance Counters: every second (the sample time is configurable between 1/4 sec and 3 secs) the application reads the "Processor(_Total)\% Processor Time" and shows a proper icon in the Task Bar.
 
+![](https://i.ibb.co/TtQ49zy/Cpu-Monitor-OWKm-Rhe-JLa.png)
+
 Optionally, it is possible to show the history window with the last values of the global CPU using the contextual menu.
 
 * Right click on the task Bar icon
