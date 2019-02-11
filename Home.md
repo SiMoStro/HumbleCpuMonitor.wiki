@@ -3,7 +3,7 @@ This is Humble CPU Monitor: its only ability is to check the total CPU usage thr
 
 ![](https://i.ibb.co/TtQ49zy/Cpu-Monitor-OWKm-Rhe-JLa.png)
 
-Optionally, it is possible to show the history window with the last values of the global CPU using the contextual menu.
+Optionally, it is possible to show the history window with the last values of the global CPU%.
 
 * Right click on the task Bar icon
   * Show CPU chart
