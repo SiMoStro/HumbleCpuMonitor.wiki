@@ -16,7 +16,13 @@ Optionally, it is possible to show the history window with the last values of th
     * 2 seconds
     * 3 seconds
   * Show total CPU Usage/Show separate CPUs
+  * Select process
   * Exit
  
+Using the Process selector through the popup menu item "Select process":
 
+![](https://i.ibb.co/1rYmYxS/Humble-Cpu-Monitor-VWn-Udt3e2-E.png)
 
+it is possible to monitor a specific process:
+
+![](https://i.ibb.co/YhYf8b1/X1hyy-XBtcm.png)
